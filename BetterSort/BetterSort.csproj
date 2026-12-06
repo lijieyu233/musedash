@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <RootNamespace>BetterSort</RootNamespace>
+        <AssemblyName>BetterSort</AssemblyName>
+        <TargetFramework>net6.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <!--
+            类库项目默认不把 PackageReference 的 dll 复制到 bin(CopyLocalLockFileAssemblies 默认 false),
+            但 MuseDashMirror 是外置 mod 依赖(BS_DEPLOY 和发版 zip 都要把它和 BetterSort.dll
+            一起带上),必须出现在 bin/。旧版用硬编码路径的 None 项兜底,但路径写的是
+            lib\net6(实际是 lib\net6.0),Exists 条件永远为 false,等于一直没生效。
+            这里用 SDK 标准属性一劳永逸。
+        -->
+        <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="0Harmony">
+            <HintPath>$(MelonNET6)\0Harmony.dll</HintPath>
+        </Reference>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>$(MelonAssemblies)\Assembly-CSharp.dll</HintPath>
+        </Reference>
+        <Reference Include="Assembly-CSharp-firstpass">
+            <HintPath>$(MelonAssemblies)\Assembly-CSharp-firstpass.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppDOTween">
+            <HintPath>$(MelonAssemblies)\Il2CppDOTween.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppGoogle.Protobuf">
+            <HintPath>$(MelonAssemblies)\Il2CppGoogle.Protobuf.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppInterop.Common">
+            <HintPath>$(MelonNET6)\Il2CppInterop.Common.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppInterop.Generator">
+            <HintPath>$(MelonNET6)\Il2CppInterop.Generator.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppInterop.Runtime">
+            <HintPath>$(MelonNET6)\Il2CppInterop.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2Cppmscorlib">
+            <HintPath>$(MelonAssemblies)\Il2Cppmscorlib.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppNAudio">
+            <HintPath>$(MelonAssemblies)\Il2CppNAudio.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppNewtonsoft.Json">
+            <HintPath>$(MelonAssemblies)\Il2CppNewtonsoft.Json.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppPeroString">
+            <HintPath>$(MelonAssemblies)\Il2CppPeroString.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppPeroTools2">
+            <HintPath>$(MelonAssemblies)\Il2CppPeroTools2.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppPeroTools2.Account">
+            <HintPath>$(MelonAssemblies)\Il2CppPeroTools2.Account.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppPeroTools2.Resources">
+            <HintPath>$(MelonAssemblies)\Il2CppPeroTools2.Resources.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppSirenix.Serialization">
+            <HintPath>$(MelonAssemblies)\Il2CppSirenix.Serialization.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2Cppspine-unity">
+            <HintPath>$(MelonAssemblies)\Il2Cppspine-unity.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppSystem">
+            <HintPath>$(MelonAssemblies)\Il2CppSystem.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppSystem.Core">
+            <HintPath>$(MelonAssemblies)\Il2CppSystem.Core.dll</HintPath>
+        </Reference>
+        <Reference Include="Il2CppSystem.Runtime.InteropServices">
+            <HintPath>$(MelonAssemblies)\Il2CppSystem.Runtime.InteropServices.dll</HintPath>
+        </Reference>
+        <Reference Include="MelonLoader">
+            <HintPath>$(MelonNET6)\MelonLoader.dll</HintPath>
+        </Reference>
+        <Reference Include="Tomlet">
+            <HintPath>$(MelonNET6)\Tomlet.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Addressables">
+            <HintPath>$(MelonAssemblies)\Unity.Addressables.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.ResourceManager">
+            <HintPath>$(MelonAssemblies)\Unity.ResourceManager.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AnimationModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.AnimationModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AudioModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.AudioModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.CoreModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ImageConversionModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.ImageConversionModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.InputLegacyModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.InputLegacyModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TextRenderingModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.TextRenderingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.UnityWebRequestModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UI">
+            <HintPath>$(MelonAssemblies)\UnityEngine.UI.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UIModule">
+            <HintPath>$(MelonAssemblies)\UnityEngine.UIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.TextMeshPro">
+            <HintPath>$(MelonAssemblies)\Unity.TextMeshPro.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <!--
+            锁版本:Version="*" 会在 MuseDashMirror 4.x 发布后自动升级,
+            引入 breaking changes 后整个 mod 编译失败且无明确报错。
+            v0.6.35 起放弃 ILRepack 内嵌,改外置 mod 依赖:MuseDashMirror.dll(3.4.2)
+            作为独立文件随 BetterSort.dll 一起放 Mods/。README/RELEASE_TEMPLATE
+            的获取直链指向上游 latest,不随此版本号同步维护;发版 zip 内附的
+            版本永远与这里的 NuGet 锁版本一致。
+        -->
+        <PackageReference Include="MuseDashMirror" Version="3.4.2"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="Resources\packs.json">
+            <LogicalName>BetterSort.Resources.packs.json</LogicalName>
+        </EmbeddedResource>
+        <!-- URO 区(4E00-9FFF)拼音首字母平表:20992 个码点逐位一字母(未知记 '.'),由
+             pinyin-pro 全量字典生成(覆盖率 20856/20992),首字母排序用 -->
+        <EmbeddedResource Include="Resources\pinyin_flat.txt">
+            <LogicalName>BetterSort.Resources.pinyin_flat.txt</LogicalName>
+        </EmbeddedResource>
+    </ItemGroup>
+
+    <!--
+        MuseDashMirror.dll 复制到 bin/:由 SDK 对 PackageReference lib 资产的默认复制行为完成
+        (lib/net6.0/MuseDashMirror.dll → 输出目录),不需要手写 CopyToOutputDirectory 条目。
+    -->
+    <!--
+        v0.6.35 起放弃 ILRepack 内嵌(连带删掉 ILRepack.targets 和 ILRepack.Lib.MSBuild.Task 包),
+        MuseDashMirror.dll 改为外置 mod 依赖:MelonLoader 把它当独立 mod 加载(它自带 MelonInfo)。
+        BetterSort 侧零代码改动即可切换——Main 的覆写从不调 base、不订阅 MuseDashMirror
+        任何事件,字体由 SortIndicator.LoadCjkFont 反射按需加载,多出的 Main 实例只是空转。
+        Mods/ 里只能保留一份 MuseDashMirror.dll(与其他 mod 共用时保留更新的那份)。
+    -->
+    <Target Name="CopyToModsFolder" AfterTargets="Build" Condition="'$(BS_DEPLOY)' == '1'">
+        <Error Text="bin/ 里没有 MuseDashMirror.dll——外置依赖部署需要它。检查 csproj 的 CopyLocalLockFileAssemblies=true 和 MuseDashMirror PackageReference 是否被改动。"
+               Condition="!Exists('$(OutputPath)MuseDashMirror.dll')"/>
+        <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="$(GameFolder)\Mods"/>
+        <Copy SourceFiles="$(OutputPath)MuseDashMirror.dll" DestinationFiles="$(GameFolder)\Mods\MuseDashMirror.dll"/>
+        <Message Text="Copied $(AssemblyName).dll + MuseDashMirror.dll -&gt; $(GameFolder)\Mods\ (外置依赖,Mods/ 里只保留这一份 MuseDashMirror.dll)" Importance="High"/>
+    </Target>
+
+</Project>

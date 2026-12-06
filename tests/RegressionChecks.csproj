@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../BetterSort/Data/LogScoreParser.cs" Link="LogScoreParser.cs" />
+    <Compile Include="../BetterSort/Sort/SongInfo.cs" Link="SongInfo.cs" />
+    <Compile Include="../BetterSort/Sort/SortMode.cs" Link="SortMode.cs" />
+    <Compile Include="../BetterSort/UI/SortListStart.cs" Link="SortListStart.cs" />
+    <Compile Include="../BetterSort/Sort/Comparers/AllComparers.cs" Link="AllComparers.cs" />
+    <Compile Include="../BetterSort/Sort/Comparers/FirstLetterKey.cs" Link="FirstLetterKey.cs" />
+  </ItemGroup>
+</Project>

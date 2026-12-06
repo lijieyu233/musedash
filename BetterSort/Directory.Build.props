@@ -1,0 +1,24 @@
+<Project>
+    <PropertyGroup>
+        <ClearOutputDirectory>false</ClearOutputDirectory>
+        <UseArtifactsOutput>true</UseArtifactsOutput>
+        <GameFolder Condition="Exists('$(MD_DIRECTORY)')">$(MD_DIRECTORY)</GameFolder>
+        <MelonLoader>$(GameFolder)\MelonLoader</MelonLoader>
+        <MelonNET6>$(MelonLoader)\net6</MelonNET6>
+        <MelonAssemblies>$(MelonLoader)\Il2CppAssemblies</MelonAssemblies>
+        <LangVersion>latest</LangVersion>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <!--
+        没设 MD_DIRECTORY 环境变量就别猜 HintPath 了——直接报错,
+        避免 CSC CS0006 "Metadata file ... could not be found" 难调试。
+    -->
+    <Target Name="RequireMDDirectory" BeforeTargets="ResolveAssemblyReferences" Condition="'$(GameFolder)' == ''">
+        <Error Text="MD_DIRECTORY 未指向有效的 Muse Dash 目录 (got: '$(MD_DIRECTORY)')。请 export MD_DIRECTORY=&quot;E:/Game/Steam/steamapps/common/Muse Dash&quot; 后再 build。" />
+    </Target>
+
+    <ItemDefinitionGroup>
+        <Reference Private="false"/>
+    </ItemDefinitionGroup>
+</Project>

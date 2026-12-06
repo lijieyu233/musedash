@@ -1,0 +1,9 @@
+packages/
+work/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.dll
+*.pdb
+*.zip

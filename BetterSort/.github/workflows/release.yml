@@ -1,0 +1,61 @@
+name: Release
+
+# 触发：推送 vX.Y.Z(可选 -rc.1 等后缀)标签
+# 只做一件事:自动创建 GitHub draft release,带 RELEASE_TEMPLATE.md 的描述。
+# 不编译 dll —— CI runner 上没装 Muse Dash,csproj 的 HintPath 引用解析不到。
+# 发版人在本地 build + 打 zip + `gh release upload` 把产物塞进这个 draft,
+# 然后去网页点 Publish。
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+*'
+
+permissions:
+  contents: write
+
+jobs:
+  draft:
+    name: Create draft release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # 校验 MelonBuildInfo.cs 里的 ModVersion 跟 tag 同步
+      # 防止你忘了改版本号就推 tag,dll 里的元数据会跟 release 标题不一致。
+      - name: Verify version matches tag
+        run: |
+          TAG_VERSION="${GITHUB_REF_NAME#v}"
+          # ModVersion 形如 internal const string ModVersion = "0.6.27";
+          SRC_VERSION=$(grep -oP 'ModVersion\s*=\s*"\K[^"]+' MelonBuildInfo.cs)
+          echo "tag:    v${TAG_VERSION}"
+          echo "source: ${SRC_VERSION}"
+          if [ "${TAG_VERSION}" != "${SRC_VERSION}" ]; then
+            echo "::error::MelonBuildInfo.cs 里 ModVersion=\"${SRC_VERSION}\" 跟 tag v${TAG_VERSION} 不一致"
+            echo "::error::发版前先改 MelonBuildInfo.cs:14 的 ModVersion,再 commit + 打 tag"
+            exit 1
+          fi
+          echo "OK: version 一致"
+
+      # 把 RELEASE_TEMPLATE.md 里的 $VERSION 替换成真实版本号,写到 $RUNNER_TEMP
+      # 避免污染 checkout 出来的源文件。
+      - name: Render release notes
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          sed "s/\\\$VERSION/${VERSION}/g" .github/RELEASE_TEMPLATE.md \
+            > "$RUNNER_TEMP/release-notes.md"
+          echo "=== rendered release notes ==="
+          cat "$RUNNER_TEMP/release-notes.md"
+
+      - name: Create draft release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: ${{ github.ref_name }}
+          body_path: ${{ runner.temp }}/release-notes.md
+          draft: true
+          prerelease: ${{ contains(github.ref_name, '-') }}
+          fail_on_unmatched_files: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

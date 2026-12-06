@@ -1,0 +1,2 @@
+with data: [{"music_uid":"test-song","music_difficulty":2,"result_finished":true,"result_acc":94.2,"result_score":12345,"result_combo":55,"result_full_combo":false}]
+with data: {"music_uid":"test-song","music_difficulty":2,"result_finished":true,"result_acc":97.5,"result_score":12400}

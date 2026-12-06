@@ -1,0 +1,46 @@
+name: CI
+
+# 触发：push 到 main / PR(任何时候)
+# 校验 .NET SDK 是否可用 + 锁版本依赖能否 restore。
+# 不跑 `dotnet build`,因为 csproj 通过 HintPath 引用 Muse Dash 本地的
+# net6/ + Il2CppAssemblies/ dll,CI runner 上没有游戏就解析不到。
+# 真正的 build 在发版前本地跑(见 docs/RELEASING.md)。
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    name: Validate project metadata
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 6
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '6.0.x'
+
+      - name: Print .NET info
+        run: dotnet --info
+
+      # 只 restore NuGet 上的 MuseDashMirror 3.4.2(v0.6.35 起是唯一一个包,ILRepack 已移除),
+      # 不 build。HintPath 解析会在 build 阶段才报 CSC CS0006,这一步能拦截
+      # "lock 文件丢了 / NuGet feed 不通"这类基础错误。
+      - name: Restore NuGet packages
+        run: dotnet restore BetterSort.csproj
+
+      # 顺手检查部署 target(BS_DEPLOY 双 DLL 拷贝)和版本号没被改坏。
+      - name: Sanity-check MSBuild inputs
+        run: |
+          echo "=== csproj PackageReference ==="
+          grep -E 'PackageReference Include=' BetterSort.csproj
+          echo ""
+          echo "=== deploy target (外置依赖双 DLL 拷贝) ==="
+          grep -A 6 'Target Name="CopyToModsFolder"' BetterSort.csproj
+          echo ""
+          echo "=== version in MelonBuildInfo.cs ==="
+          grep ModVersion MelonBuildInfo.cs

@@ -1,0 +1,13 @@
+global using System.Threading;
+global using HarmonyLib;
+global using MelonLoader;
+global using MelonLoader.Utils;
+global using MuseDashMirror.Attributes;
+global using MuseDashMirror.Attributes.EventAttributes.PatchEvents;
+global using MuseDashMirror.Attributes.EventAttributes.SceneEvents;
+global using MuseDashMirror.EventArguments;
+global using MuseDashMirror.Extensions.UnityExtensions;
+global using static BetterSort.MelonBuildInfo;
+global using static MuseDashMirror.UI.Colors;
+global using static MuseDashMirror.UI.Fonts;
+global using MuseDashMirror.Utils;

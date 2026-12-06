@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo><EnableNETAnalyzers>false</EnableNETAnalyzers>
+    <GameRoot Condition="'$(GameRoot)' == ''">F:\SteamLibrary\steamapps\common\Muse Dash</GameRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameRoot)\MelonLoader\net6\MelonLoader.dll" Private="false" />
+    <Reference Include="$(GameRoot)\MelonLoader\net6\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(GameRoot)\MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(GameRoot)\MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(GameRoot)\MelonLoader\Il2CppAssemblies\UnityEngine.AudioModule.dll" Private="false" />
+  </ItemGroup>
+</Project>
