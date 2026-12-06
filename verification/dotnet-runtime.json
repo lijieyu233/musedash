@@ -1,0 +1,11 @@
+{
+  "Version": "6.0.36",
+  "Asset": {
+    "name": "dotnet-runtime-win-x64.zip",
+    "rid": "win-x64",
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/6.0.36/dotnet-runtime-6.0.36-win-x64.zip",
+    "hash": "935db5c6cee19f2c016e67168bfae7b491044735de76c673abb3b125dd325fd5e779d7efe12ba80178d46689ae70a25e558a3fa846417d44c5f4ca256e7f4bf2"
+  },
+  "ActualHash": "935DB5C6CEE19F2C016E67168BFAE7B491044735DE76C673ABB3B125DD325FD5E779D7EFE12BA80178D46689AE70A25E558A3FA846417D44C5F4CA256E7F4BF2",
+  "Directory": "F:\\SteamLibrary\\steamapps\\common\\Muse Dash\\MelonLoader\\Dependencies\\dotnet"
+}

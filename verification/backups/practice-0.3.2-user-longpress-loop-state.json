@@ -1,0 +1,507 @@
+{
+  "utc": "2026-11-04T15:26:16.1247438Z",
+  "phase": "waiting",
+  "chart": "84-2:2",
+  "enabled": true,
+  "session": true,
+  "round": 3,
+  "mode": "Loop",
+  "request": {
+    "Mode": 0,
+    "StartSeconds": 27.104,
+    "EndSeconds": 53.704,
+    "LeadInSeconds": 2,
+    "PlaybackStart": 25.104
+  },
+  "sceneGeneration": 10,
+  "seekMilliseconds": 465.2018,
+  "target": 25.104,
+  "clockOffset": -0.00099945068359375,
+  "range": {
+    "StartSeconds": 27.104,
+    "EndSeconds": 53.704,
+    "LeadInSeconds": 2,
+    "PlaybackStart": 25.104
+  },
+  "gameTime": 50.37,
+  "audioTime": 50.367,
+  "audioLength": 171.07692,
+  "musicStartTime": 0,
+  "stopwatchMs": 50370,
+  "isInGame": false,
+  "isPause": true,
+  "lastTnoIndex": 1302,
+  "lastTnoTime": 169.952,
+  "isPlaying": false,
+  "timeScale": 1,
+  "timersPaused": true,
+  "pauseRegistrations": 1341,
+  "m_CurTime": 0,
+  "m_LastMusicTick": 50357,
+  "m_TnoIdx": -1,
+  "objTimer": {
+    "precision": 100,
+    "passedTick": 5036,
+    "prePassedTick": 5035,
+    "passedCount": 168,
+    "m_curPassedTick": 5036,
+    "pass": 50.36,
+    "fInterval": 0.01,
+    "totalTick": 36000,
+    "eventSlots": 17263,
+    "ticksLength": 100
+  },
+  "stepTimer": {
+    "precision": 100,
+    "passedTick": 5036,
+    "prePassedTick": 5035,
+    "passedCount": 0,
+    "m_curPassedTick": 5036,
+    "pass": 50.36,
+    "fInterval": 0.01,
+    "totalTick": 36100,
+    "eventSlots": 500,
+    "ticksLength": 100
+  },
+  "sceneTimer": {
+    "precision": 100,
+    "passedTick": -1,
+    "prePassedTick": 0,
+    "passedCount": 0,
+    "m_curPassedTick": 0,
+    "pass": -0.01,
+    "fInterval": 0.01,
+    "totalTick": 0,
+    "eventSlots": null,
+    "ticksLength": 100
+  },
+  "noteCount": 1303,
+  "spawnEvents": 753,
+  "recentSpawnTicks": [
+    47.52,
+    47.82,
+    47.85,
+    47.98,
+    48.13,
+    48.23,
+    48.33,
+    48.43,
+    48.53,
+    48.63,
+    48.73,
+    48.75,
+    49.05,
+    49.08,
+    49.21,
+    49.36,
+    49.67,
+    49.67,
+    49.98,
+    50.28
+  ],
+  "perfect": 10,
+  "great": 14,
+  "misses": 29,
+  "firstNotes": [
+    {
+      "index": 0,
+      "tick": 0,
+      "show": 0,
+      "miss": 0.01
+    },
+    {
+      "index": 1,
+      "tick": 1.231,
+      "show": 0.13,
+      "miss": 1.371
+    },
+    {
+      "index": 2,
+      "tick": 1.846,
+      "show": 0.75,
+      "miss": 1.986
+    },
+    {
+      "index": 3,
+      "tick": 2.462,
+      "show": 1.36,
+      "miss": 2.602
+    },
+    {
+      "index": 4,
+      "tick": 3.077,
+      "show": 1.98,
+      "miss": 3.217
+    }
+  ],
+  "_events": [
+    {
+      "utc": "2026-11-04T14:59:57.2744571Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Driver",
+        "generation": 1
+      }
+    },
+    {
+      "utc": "2026-11-04T14:59:57.7745313Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Welcome",
+        "generation": 2
+      }
+    },
+    {
+      "utc": "2026-11-04T15:19:32.8963573Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Loading",
+        "generation": 3
+      }
+    },
+    {
+      "utc": "2026-11-04T15:19:35.8892372Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "UISystem_PC",
+        "generation": 4
+      }
+    },
+    {
+      "utc": "2026-11-04T15:19:57.0248133Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Loading",
+        "generation": 5
+      }
+    },
+    {
+      "utc": "2026-11-04T15:19:59.2500935Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "GameMain",
+        "generation": 6
+      }
+    },
+    {
+      "utc": "2026-11-04T15:22:23.2559001Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Loading",
+        "generation": 7
+      }
+    },
+    {
+      "utc": "2026-11-04T15:22:25.9927842Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "UISystem_PC",
+        "generation": 8
+      }
+    },
+    {
+      "utc": "2026-11-04T15:22:31.416411Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Loading",
+        "generation": 9
+      }
+    },
+    {
+      "utc": "2026-11-04T15:22:33.7452555Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "GameMain",
+        "generation": 10
+      }
+    },
+    {
+      "utc": "2026-11-04T15:22:41.5635907Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:20.000",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:22:41.9840092Z",
+      "name": "seek",
+      "data": {
+        "target": 20,
+        "round": 1,
+        "gameTime": 20.008,
+        "audioTime": 20.008,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 346.4448,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 6,
+          "Paused": false
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:23:48.8087676Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:53.373",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:23:49.2359466Z",
+      "name": "seek",
+      "data": {
+        "target": 53.373,
+        "round": 1,
+        "gameTime": 53.374,
+        "audioTime": 53.373,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 426.7739,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 6,
+          "Paused": false
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:23:50.3519859Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:53.373",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:23:50.7415575Z",
+      "name": "seek",
+      "data": {
+        "target": 53.373,
+        "round": 1,
+        "gameTime": 53.371,
+        "audioTime": 53.371,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 389.0751,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 6,
+          "Paused": false
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:23:51.296469Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:53.373",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:23:51.7147911Z",
+      "name": "seek",
+      "data": {
+        "target": 53.373,
+        "round": 1,
+        "gameTime": 53.369,
+        "audioTime": 53.368,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 417.8134,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 7,
+          "Paused": false
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:23:52.1145218Z",
+      "name": "pause",
+      "data": {
+        "audioTime": 53.704
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:07.0251515Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:26.326",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:07.4242202Z",
+      "name": "seek",
+      "data": {
+        "target": 26.326,
+        "round": 1,
+        "gameTime": 26.332,
+        "audioTime": 26.326,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 398.804,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 11,
+          "Paused": true
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:09.8204796Z",
+      "name": "resume",
+      "data": {
+        "audioTime": 26.332
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:10.7395611Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:26.326",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:11.1412852Z",
+      "name": "seek",
+      "data": {
+        "target": 26.326,
+        "round": 1,
+        "gameTime": 26.326,
+        "audioTime": 26.326,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 401.2605,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 11,
+          "Paused": false
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:12.0233351Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:26.326",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:12.4164662Z",
+      "name": "seek",
+      "data": {
+        "target": 26.326,
+        "round": 1,
+        "gameTime": 26.321,
+        "audioTime": 26.32,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 392.7042,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 11,
+          "Paused": false
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:13.2517355Z",
+      "name": "pause",
+      "data": {
+        "audioTime": 27.104
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:16.0410062Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u5F00\u59CB\u7247\u6BB5\u7EC3\u4E60",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:16.4106442Z",
+      "name": "seek",
+      "data": {
+        "target": 25.104,
+        "round": 1,
+        "gameTime": 25.104,
+        "audioTime": 25.104,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 369.3047,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 17,
+          "Paused": true
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:18.7737905Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u624B\u52A8\u91CD\u7EC3",
+        "round": 1
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:19.2019173Z",
+      "name": "seek",
+      "data": {
+        "target": 25.104,
+        "round": 2,
+        "gameTime": 25.104,
+        "audioTime": 25.104,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 427.8396,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 17,
+          "Paused": true
+        }
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:25.5962617Z",
+      "name": "resume",
+      "data": {
+        "audioTime": 25.112
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:29.4181539Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u624B\u52A8\u91CD\u7EC3",
+        "round": 2
+      }
+    },
+    {
+      "utc": "2026-11-04T15:25:29.8833915Z",
+      "name": "seek",
+      "data": {
+        "target": 25.104,
+        "round": 3,
+        "gameTime": 25.103,
+        "audioTime": 25.103,
+        "inPlace": true,
+        "generation": 10,
+        "elapsedMs": 465.2018,
+        "result": {
+          "ResetObjects": 1302,
+          "VisibleNotes": 17,
+          "Paused": false
+        }
+      }
+    }
+  ]
+}

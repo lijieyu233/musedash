@@ -1,0 +1,167 @@
+[18:43:48.542] [MelonLoader.Bootstrap] Using HostFXR Path: F:\SteamLibrary\steamapps\common\Muse Dash\MelonLoader\Dependencies\dotnet\host\fxr\6.0.36\hostfxr.dll
+[18:43:48.569] [MelonLoader.Bootstrap] Using .NET runtime: 'F:\SteamLibrary\steamapps\common\Muse Dash\MelonLoader\Dependencies\dotnet'
+
+[18:43:48.823] ------------------------------
+[18:43:48.824] MelonLoader v0.7.3 Open-Beta
+[18:43:48.825] OS: Windows 10
+[18:43:48.825] Hash Code: BDD43DC0F3893C208C95389B863AB61C967AE14204DA0DD8051647E754C8709B
+[18:43:48.825] ------------------------------
+[18:43:48.826] Game Type: Il2cpp
+[18:43:48.826] Game Arch: x64
+[18:43:48.826] ------------------------------
+[18:43:48.826] Command-Line: 
+[18:43:48.826] ------------------------------
+[18:43:48.827] Core::BasePath = F:\SteamLibrary\steamapps\common\Muse Dash
+[18:43:48.827] Game::BasePath = F:\SteamLibrary\steamapps\common\Muse Dash
+[18:43:48.827] Game::DataPath = F:\SteamLibrary\steamapps\common\Muse Dash\musedash_Data
+[18:43:48.827] Game::ApplicationPath = F:\SteamLibrary\steamapps\common\Muse Dash\musedash.exe
+[18:43:48.827] Runtime Type: net6
+[18:43:48.893] ------------------------------
+[18:43:48.894] Game Name: MuseDash
+[18:43:48.894] Game Developer: PeroPeroGames
+[18:43:48.895] Unity Version: 2019.4.41f1
+[18:43:48.896] Game Version: 6.8.0
+[18:43:48.896] ------------------------------
+
+[18:43:49.387] Preferences Loaded!
+
+[18:43:49.398] Loading UserLibs...
+[18:43:49.400] 0 UserLibs loaded.
+
+[18:43:49.401] Loading Plugins...
+[18:43:49.406] 0 Plugins loaded.
+
+[18:43:49.834] Loading Il2CppAssemblyGenerator...
+[18:43:49.869] [Il2CppAssemblyGenerator] Contacting RemoteAPI...
+[18:43:50.361] [Il2CppAssemblyGenerator] RemoteAPI.DumperVersion = null
+[18:43:50.361] [Il2CppAssemblyGenerator] RemoteAPI.ObfuscationRegex = null
+[18:43:50.362] [Il2CppAssemblyGenerator] RemoteAPI.MappingURL = null
+[18:43:50.362] [Il2CppAssemblyGenerator] RemoteAPI.MappingFileSHA512 = null
+[18:43:50.366] [Il2CppAssemblyGenerator] Using Cpp2IL Version: 2022.1.0-pre-release.21
+[18:43:50.366] [Il2CppAssemblyGenerator] Using Il2CppInterop Version = 1.5.1-ci.845+f03c8f4ae507d47ea814f3d11d1ec6b0391c1576
+[18:43:50.367] [Il2CppAssemblyGenerator] Using Unity Dependencies Version = 2019.4.41
+[18:43:50.367] [Il2CppAssemblyGenerator] Using Deobfuscation Regex = null
+[18:43:50.368] [Il2CppAssemblyGenerator] Cpp2IL is up to date.
+[18:43:50.368] [Il2CppAssemblyGenerator] Cpp2IL.Plugin.StrippedCodeRegSupport is up to date.
+[18:43:50.368] [Il2CppAssemblyGenerator] UnityDependencies is up to date.
+[18:43:50.368] [Il2CppAssemblyGenerator] Checking GameAssembly...
+[18:43:50.507] [Il2CppAssemblyGenerator] Assembly is up to date. No Generation Needed.
+
+[18:43:50.508] Loading Mods...
+[18:43:50.533] ------------------------------
+[18:43:50.543] Melon Assembly loaded: '.\Mods\BetterSort.dll'
+[18:43:50.543] SHA256 Hash: '84F18C1CC43032ED7683C520BCA07730189CC0B1064C0A081CD3AD5B381E36A3'
+[18:43:50.545] Melon Assembly loaded: '.\Mods\MuseDashMirror.dll'
+[18:43:50.545] SHA256 Hash: 'DC0DE658BB36855805D676E2989815D82797A98EBA973745A158D040D54BEBFD'
+[18:43:50.546] Melon Assembly loaded: '.\Mods\SegmentPractice.dll'
+[18:43:50.546] SHA256 Hash: '6358413BFF699B499533AA580F0170B68FC45D80D3A8C98133582F0CA309E7B1'
+[18:43:50.555] [WARNING] ==Normal users can ignore this warning==
+Melon 'BetterSort' by 'Thedeergod & BetterSort Contributors' has version '0.6.36.2' which does not use the Semantic Versioning format. Versions using formats other than the Semantic Versioning format will not be supported in the future versions of MelonLoader.
+For more details, see: https://semver.org
+
+[18:43:50.848] ------------------------------
+[18:43:50.848] MuseDashMirror v3.4.2
+[18:43:50.848] by lxy
+[18:43:50.849] Assembly: MuseDashMirror.dll
+[18:43:50.849] ------------------------------
+[18:43:50.852] ------------------------------
+[18:43:50.852] BetterSort v0.6.36.2
+[18:43:50.852] by Thedeergod & BetterSort Contributors
+[18:43:50.853] Assembly: BetterSort.dll
+[18:43:50.853] ------------------------------
+[18:43:50.856] ------------------------------
+[18:43:50.856] SegmentPractice v0.3.0
+[18:43:50.856] by reed
+[18:43:50.856] Assembly: SegmentPractice.dll
+[18:43:50.856] ------------------------------
+[18:43:50.857] ------------------------------
+[18:43:50.857] 3 Mods loaded.
+
+[18:43:51.892] [Il2CppInterop] Registered mono type MelonLoader.Support.MonoEnumeratorWrapper in il2cpp domain
+[18:43:51.947] Support Module Loaded: F:\SteamLibrary\steamapps\common\Muse Dash\MelonLoader\Dependencies\SupportModules\Il2Cpp.dll
+[18:43:53.546] [BetterSort] MelonPreferences Loaded from F:\SteamLibrary\steamapps\common\Muse Dash\UserData\BetterSort.cfg
+[18:43:53.574] [BetterSort] [BetterSort] 物量缓存:50 条
+[18:43:53.766] [BetterSort] [BetterSort] 日志扫描完成:9 个文件,18 条最佳成绩
+[18:43:53.784] [BetterSort] 数据层初始化完成
+[18:43:53.797] [BetterSort] [BetterSort] moe 排名:账号 ID 未知,跳过(下次日志刷新后自动重试)
+[18:43:53.798] [BetterSort] v0.6.36.2 已初始化。排序模式:Achievement
+[18:43:53.799] [BetterSort] 循环=F8 窗口=F9 切档=R。等待场景就绪后建 UI...
+[18:43:53.860] SegmentPractice 0.3.0 已加载：关卡内跳转，无需重载开场。F10 面板 / F4 跳转 / F6 起点 / F7 终点 / F8 循环 / F5 重练 / F11 暂停
+[18:43:54.725] [Il2CppInterop] Registered mono type MelonLoader.Support.SM_Component in il2cpp domain
+[18:43:54.732] [BetterSort] OnSceneWasLoaded: scene='Driver' buildIndex=0
+[18:43:54.955] [WARNING] [BetterSort] [BetterSort] moe 定数拉取失败:Response status code does not indicate success: 502 (Bad Gateway).
+[18:43:54.957] [BetterSort] 定数缓存刷新完成:md=0 moe=0
+[18:43:54.986] [WARNING] [BetterSort] [BetterSort] 在线曲包名拉取失败(用静态表):Response status code does not indicate success: 502 (Bad Gateway).
+[18:43:55.238] [BetterSort] OnSceneWasLoaded: scene='Welcome' buildIndex=-1
+[18:53:00.524] [BetterSort] OnSceneWasLoaded: scene='Loading' buildIndex=-1
+[18:53:02.839] [BetterSort] OnSceneWasLoaded: scene='UISystem_PC' buildIndex=-1
+[18:53:02.965] [BetterSort] [BetterSort] 日志扫描完成:10 个文件,18 条最佳成绩
+[18:53:02.990] [BetterSort] [BetterSort] m_ClearSongMap:count=428 样例=[43-3_1, 0-1_1, 0-54_1, 0-5_1, 0-29_1] FC物量重建=4 条(对照日志 FC 真值可判定该集合语义)
+[18:53:03.001] [BetterSort] [BetterSort] 运行时成绩源:uid 数=308 记录数=428 dl1=28 dl2=205 dl3=191 dl4=3 dl5=1 accStr非空=428
+[18:53:03.001] [BetterSort] [BetterSort]   样例:uid=43-3 dl=1 score=67605 acc=0.7509 accStr解析=75.09 evaluate=2 clear=1 combo=65
+[18:53:03.002] [BetterSort] [BetterSort]   样例:uid=43-3 dl=2 score=225865 acc=0.9834 accStr解析=98.34 evaluate=5 clear=1 combo=427
+[18:53:03.003] [BetterSort] [BetterSort]   FC样本(日志FC,acc=98.24):uid=74-4 dl=2 evaluate=5 clear=16 combo=760 acc=0.9841
+[18:53:03.008] [BetterSort] [BetterSort]     成就config:74-4 bucket1 [0]74-4-1-0 cond=Punch✗ [1]74-4-1-1 cond=Combo✗ 
+[18:53:03.008] [BetterSort] [BetterSort]   FC样本(日志FC,acc=97.46):uid=25-5 dl=2 evaluate=5 clear=2 combo=271 acc=0.97459996
+[18:53:03.008] [BetterSort] [BetterSort]     成就config:25-5 bucket1 [0]25-5-1-0 cond=Judge✗ [1]25-5-1-1 cond=Punch✗ 
+[18:53:03.009] [BetterSort] [BetterSort]   FC样本(日志FC,acc=95.62):uid=85-5 dl=2 evaluate=5 clear=1 combo=426 acc=0.9562
+[18:53:03.009] [BetterSort] [BetterSort]     成就config:85-5 bucket1 [0]85-5-1-0 cond=Combo✗ [1]85-5-1-1 cond=Punch✗ 
+[18:53:03.009] [BetterSort] [BetterSort]   非FC样本(日志无FC,acc=97.63):uid=34-4 dl=2 evaluate=5 clear=8 combo=513 acc=0.9763
+[18:53:03.009] [BetterSort] [BetterSort]     成就config:34-4 bucket1 [0]34-4-1-0 cond=Evaluate✗ [1]34-4-1-1 cond=Punch✗ 
+[18:53:03.010] [BetterSort] [BetterSort]   成就样本:uid=0-5 count=3 [0-5-easy-0,0-5-normal-0,0-5-normal-1]
+[18:53:03.010] [BetterSort] [BetterSort]   成就样本:uid=0-48 count=2 [0-48-easy-0,0-48-normal-0]
+[18:53:03.010] [BetterSort] [BetterSort] 运行时成绩源校验:难度offset=1(18>1);达成率刻度×100(×100 中位差0 < ×1 中位差93.99(18 对));合并 428 条(日志 18 条)
+[18:53:03.011] [BetterSort] [BetterSort] 运行时成绩合并:日志 18 条 → 合并后 428 条
+[18:53:03.028] [BetterSort] [BetterSort] moe 排名:账号 ID 未知,跳过(下次日志刷新后自动重试)
+[18:53:03.029] [BetterSort] [BetterSort] 首次进入选曲场景,开始建 UI
+[18:53:03.031] [BetterSort] [BetterSort] 热键监听已启动:循环=F8 窗口=F9 切档=R
+[18:53:03.039] [BetterSort] [BetterSort] 使用 MuseDashMirror 自带 CJK 字体 SourceHanSansCN-Heavy
+[18:53:03.045] [Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain
+[18:53:03.055] [BetterSort] [BetterSort] 底部排序按钮条已就绪(横向平铺:默认/完成度/md分数/md定数/moe分数/moe定数/展开)
+[18:53:03.058] [BetterSort] [BetterSort] 左下角难度档位条已就绪(萌新/高手/大触/隐藏/弹幕/隐藏窗,默认大触,仅影响信息窗)
+[18:53:03.062] [BetterSort] [BetterSort] 歌曲信息窗已就绪(选歌列表左侧,hover 跟随)
+[18:53:03.062] [BetterSort] [BetterSort] UI 建好(右下排序菜单 / 左下难度选项 / 左侧信息窗 / F9 开侧边栏 / F8 切模式 / R 切档)
+[18:53:03.220] [BetterSort] [BetterSort] 筛选状态:raw(diffTgl=2, level=[7,7]) → 等级范围=[8,8](1 基),难度按"范围内最佳成绩档"选取
+[18:58:36.270] [BetterSort] [BetterSort] 实际列表核对:有成绩=100/294,准确度顺序异常=0,选中索引=-1,滚动位置=0.0
+[18:58:36.285] [BetterSort] [BetterSort] 筛选状态:raw(diffTgl=2, level=[7,7]) → 等级范围=[8,8](1 基),难度按"范围内最佳成绩档"选取
+[18:58:36.286] [BetterSort] 排序 patch 首次触发,hook 链正常
+[18:58:36.288] [BetterSort] [BetterSort] 诊断: m_StageShowMusicUids.Count=195
+[18:58:36.288] [BetterSort] [BetterSort]   [0] uid='0-61' name='Cryogenic' bpm='145'
+[18:58:36.289] [BetterSort] [BetterSort]   [1] uid='52-2' name='Ornamentじゃない(Muse Dash Mix)' bpm='136'
+[18:58:36.289] [BetterSort] [BetterSort]   [2] uid='52-3' name='Baby Pink (w/ YUC'e)' bpm='126'
+[18:58:36.289] [BetterSort] [BetterSort]   [3] uid='52-4' name='ここにいる (I'm Here)' bpm='126'
+[18:58:36.289] [BetterSort] [BetterSort]   [4] uid='51-0' name='假面日记' bpm='130'
+[18:58:36.289] [BetterSort] [BetterSort]   [5] uid='50-3' name='KABOOOOOM!!!!' bpm='175'
+[18:58:36.290] [BetterSort] [BetterSort]   [6] uid='49-0' name='Pray a LOVE' bpm='123'
+[18:58:36.290] [BetterSort] [BetterSort]   [7] uid='48-2' name='Groovin Up' bpm='120'
+[18:58:36.290] [BetterSort] [BetterSort]   [8] uid='48-3' name='I Want You' bpm='140'
+[18:58:36.290] [BetterSort] [BetterSort]   [9] uid='48-5' name='Elastic STAR' bpm='132'
+[18:58:36.290] [BetterSort] [BetterSort]   [10] uid='52-1' name='daydream girl' bpm='114'
+[18:58:36.291] [BetterSort] [BetterSort]   [11] uid='48-6' name='U.A.D' bpm='129'
+[18:58:36.291] [BetterSort] [BetterSort]   [12] uid='48-9' name='Don't Die' bpm='175'
+[18:58:36.291] [BetterSort] [BetterSort]   [13] uid='48-11' name='Fancy Night' bpm='122'
+[18:58:36.291] [BetterSort] [BetterSort]   [14] uid='48-12' name='Can We Talk' bpm='125'
+[18:58:36.291] [BetterSort] [BetterSort]   [15] uid='48-13' name='Give Me 5' bpm='121'
+[18:58:36.292] [BetterSort] [BetterSort]   [16] uid='46-0' name='Bang!!' bpm='130'
+[18:58:36.292] [BetterSort] [BetterSort]   [17] uid='46-1' name='Paradise Ⅱ' bpm='128'
+[18:58:36.292] [BetterSort] [BetterSort]   [18] uid='46-5' name='异想天' bpm='191'
+[18:58:36.292] [BetterSort] [BetterSort]   [19] uid='45-1' name='with U' bpm='155'
+[18:58:36.292] [BetterSort] [BetterSort]   [20] uid='44-0' name='Party in the HOLLOWood feat. ななひら' bpm='178'
+[18:58:36.293] [BetterSort] [BetterSort]   [21] uid='48-8' name='Memory of Beach' bpm='130'
+[18:58:36.293] [BetterSort] [BetterSort]   [22] uid='44-2' name='Howlin' Pumpkin' bpm='140'
+[18:58:36.293] [BetterSort] [BetterSort]   [23] uid='53-5' name='Run through' bpm='180'
+[18:58:36.293] [BetterSort] [BetterSort]   [24] uid='54-5' name='ENDLESS CIDER (feat. Such)' bpm='128'
+[18:58:36.293] [BetterSort] [BetterSort]   [25] uid='67-5' name='Sleep Tight feat. まこと' bpm='123'
+[18:58:36.294] [BetterSort] [BetterSort]   [26] uid='64-0' name='すとり～ま～FIRE!?!?' bpm='140'
+[18:58:36.294] [BetterSort] [BetterSort]   [27] uid='64-3' name='曲はサビが9割 feat. まめこ' bpm='200'
+[18:58:36.294] [BetterSort] [BetterSort]   [28] uid='64-5' name='ナイトシティ・ランウェイ' bpm='137'
+[18:58:36.294] [BetterSort] [BetterSort]   [29] uid='64-6' name='Chaos Shotgun feat. ChumuNote' bpm='180'
+[18:58:36.294] [BetterSort] [BetterSort]   ... (165 more)
+[18:58:37.173] [BetterSort] [BetterSort] 实际列表核对:有成绩=0/194,准确度顺序异常=0,选中索引=192,滚动位置=192.0
+[18:58:44.085] [BetterSort] OnSceneWasLoaded: scene='Loading' buildIndex=-1
+[18:58:46.283] [BetterSort] OnSceneWasLoaded: scene='GameMain' buildIndex=-1
+[18:58:54.127] [SegmentPractice] 练习状态 baseline: game=0.020 audio=0.024 obj=0.000 round=0
+[18:58:55.243] [SegmentPractice] 练习状态 before-seek: game=1.136 audio=1.144 obj=1.120 round=0
+[18:58:55.516] [SegmentPractice] 练习状态 after-seek: game=11.124 audio=11.120 obj=11.120 round=1
+[18:58:55.517] [SegmentPractice] 已跳转至 00:11.128，继续向后游玩；原场景跳转 277.1 ms，重置 744 个对象，恢复 9 个在途音符，场景代数 6
+[18:58:55.522] [SegmentPractice] 练习状态 running: game=11.129 audio=11.136 obj=11.120 round=1

@@ -1,0 +1,188 @@
+{
+  "utc": "2026-11-04T10:58:55.5215358Z",
+  "phase": "running",
+  "chart": "92-2:2",
+  "enabled": true,
+  "session": true,
+  "round": 1,
+  "mode": "Jump",
+  "request": {
+    "Mode": 1,
+    "StartSeconds": 11.128000020980835,
+    "EndSeconds": null,
+    "LeadInSeconds": 0,
+    "PlaybackStart": 11.128000020980835
+  },
+  "sceneGeneration": 6,
+  "seekMilliseconds": 277.0992,
+  "target": 11.128000020980835,
+  "clockOffset": -0.008000016212463379,
+  "range": {
+    "StartSeconds": 20,
+    "EndSeconds": 35,
+    "LeadInSeconds": 2,
+    "PlaybackStart": 18
+  },
+  "gameTime": 11.129,
+  "audioTime": 11.136,
+  "audioLength": 134.27026,
+  "musicStartTime": 0,
+  "stopwatchMs": 11129,
+  "isInGame": true,
+  "isPause": false,
+  "lastTnoIndex": 0,
+  "lastTnoTime": 0,
+  "m_CurTime": 0,
+  "m_LastMusicTick": 11125,
+  "m_TnoIdx": -1,
+  "objTimer": {
+    "precision": 100,
+    "passedTick": 1112,
+    "prePassedTick": 1112,
+    "passedCount": 0,
+    "m_curPassedTick": 1112,
+    "pass": 11.12,
+    "fInterval": 0.01,
+    "totalTick": 36000,
+    "eventSlots": 13617,
+    "ticksLength": 100
+  },
+  "stepTimer": {
+    "precision": 100,
+    "passedTick": 1112,
+    "prePassedTick": 1112,
+    "passedCount": 0,
+    "m_curPassedTick": 1112,
+    "pass": 11.12,
+    "fInterval": 0.01,
+    "totalTick": 36100,
+    "eventSlots": 500,
+    "ticksLength": 100
+  },
+  "sceneTimer": {
+    "precision": 100,
+    "passedTick": -1,
+    "prePassedTick": 0,
+    "passedCount": 0,
+    "m_curPassedTick": 0,
+    "pass": -0.01,
+    "fInterval": 0.01,
+    "totalTick": 0,
+    "eventSlots": null,
+    "ticksLength": 100
+  },
+  "noteCount": 745,
+  "spawnEvents": 0,
+  "recentSpawnTicks": [],
+  "perfect": 0,
+  "great": 0,
+  "misses": 0,
+  "firstNotes": [
+    {
+      "index": 0,
+      "tick": 0,
+      "show": 0,
+      "miss": 0.01
+    },
+    {
+      "index": 1,
+      "tick": 1.297,
+      "show": 0.03,
+      "miss": 1.437
+    },
+    {
+      "index": 2,
+      "tick": 1.784,
+      "show": 0.52,
+      "miss": 1.954
+    },
+    {
+      "index": 3,
+      "tick": 2.27,
+      "show": 1,
+      "miss": 2.44
+    },
+    {
+      "index": 4,
+      "tick": 2.595,
+      "show": 1.33,
+      "miss": 2.765
+    }
+  ],
+  "_events": [
+    {
+      "utc": "2026-11-04T10:43:54.7334752Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Driver",
+        "generation": 1
+      }
+    },
+    {
+      "utc": "2026-11-04T10:43:55.238639Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Welcome",
+        "generation": 2
+      }
+    },
+    {
+      "utc": "2026-11-04T10:53:00.5247898Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Loading",
+        "generation": 3
+      }
+    },
+    {
+      "utc": "2026-11-04T10:53:03.0626544Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "UISystem_PC",
+        "generation": 4
+      }
+    },
+    {
+      "utc": "2026-11-04T10:58:44.0868585Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "Loading",
+        "generation": 5
+      }
+    },
+    {
+      "utc": "2026-11-04T10:58:46.2833619Z",
+      "name": "scene-loaded",
+      "data": {
+        "sceneName": "GameMain",
+        "generation": 6
+      }
+    },
+    {
+      "utc": "2026-11-04T10:58:55.2340413Z",
+      "name": "restart",
+      "data": {
+        "reason": "\u51C6\u5907\u8DF3\u8F6C\u81F3 00:11.128",
+        "round": 0
+      }
+    },
+    {
+      "utc": "2026-11-04T10:58:55.5122148Z",
+      "name": "seek",
+      "data": {
+        "target": 11.128000020980835,
+        "round": 1,
+        "gameTime": 11.12,
+        "audioTime": 11.12,
+        "inPlace": true,
+        "generation": 6,
+        "elapsedMs": 277.0992,
+        "result": {
+          "ResetObjects": 744,
+          "VisibleNotes": 9,
+          "Paused": false
+        }
+      }
+    }
+  ]
+}
