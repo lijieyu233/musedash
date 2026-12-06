@@ -1,0 +1,6 @@
+{
+  "Runtime": "6.0.36",
+  "Location": "F:\\SteamLibrary\\steamapps\\common\\Muse Dash\\MelonLoader\\Dependencies\\dotnet",
+  "SHA512": "CEE88FEF07643DCEB3D34EA71B64EEAE85B8E39E7042BC4D35BC3A1F1DF29373681DC48E31C01C9F593EC412699F6762B6FC5817433283C89DF35A27CE8885BF",
+  "Source": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/6.0.36/windowsdesktop-runtime-6.0.36-win-x64.zip"
+}

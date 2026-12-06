@@ -1,0 +1,11 @@
+{
+  "Date": "2026-11-09",
+  "Version": "0.4.10",
+  "Status": "Deployed, targeted runtime checks passed",
+  "Build": "Zero warnings and errors; all 5 model checks passed",
+  "SHA256": "5024C5A3F0F868B15B78996DB4FF0D8D1C0F9305A7D1669C67CF90DB5FD00103",
+  "InstalledDll": "F:\\SteamLibrary\\steamapps\\common\\Muse Dash\\Mods\\SegmentPractice.dll",
+  "Runtime": "42-2 difficulty 1: full hold before and after two seeks gives head/tail Perfect, three sustain judgements, completion count 1 and releases input. Difficulty 3: Boss section entry/exit and previously invisible notes reviewed in run2 screenshots. End accuracy 0 matches native for untouched 26-point suffix. See seek-0.4.10.",
+  "Limitations": "Selected chart and segments, not every chart or character",
+  "GameActions": "Temporary test module removed; restart via Steam"
+}

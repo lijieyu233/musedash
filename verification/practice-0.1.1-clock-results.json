@@ -1,0 +1,12 @@
+{
+  "Samples": 53,
+  "Rounds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "MaxGameAudioDifference": 0.013999999999999346,
+  "MaxGameTimerDifference": 0.012000000000000455
+}

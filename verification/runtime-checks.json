@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-03",
+  "game_version": "6.8.0",
+  "process_id": 22848,
+  "game_executable": "F:\\SteamLibrary\\steamapps\\common\\Muse Dash\\MuseDash.exe",
+  "log_file": "F:\\SteamLibrary\\steamapps\\common\\Muse Dash\\MelonLoader\\Latest.log",
+  "loaded_mods": { "BetterSort": "0.6.36", "MuseDashMirror": "3.4.2" },
+  "sort_config": { "mode": "Achievement", "ascending": true },
+  "observed_log_evidence": {
+    "scene": "UISystem_PC",
+    "runtime_score_records": 422,
+    "filter_level_range": [8, 8],
+    "bottom_sort_bar_created": true,
+    "sort_hook_triggered": true
+  },
+  "warnings": [
+    "Log score parser: DateTime out of range; runtime source imported 422 records",
+    "Online chart constants and album name requests returned HTTP 502"
+  ],
+  "visual_verification": "NOT VERIFIED: FrameArrived timed out; refreshed window then window capture timed out",
+  "direction_toggle_verification": "NOT VERIFIED"
+}

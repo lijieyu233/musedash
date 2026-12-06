@@ -1,0 +1,21 @@
+{
+  "Date": "2026-11-09",
+  "Mods": [
+    {
+      "RelativePath": "Mods/BetterSort.dll",
+      "SHA256": "84F18C1CC43032ED7683C520BCA07730189CC0B1064C0A081CD3AD5B381E36A3"
+    },
+    {
+      "RelativePath": "Mods/MuseDashMirror.dll",
+      "SHA256": "DC0DE658BB36855805D676E2989815D82797A98EBA973745A158D040D54BEBFD"
+    },
+    {
+      "RelativePath": "Mods/SegmentPractice.dll",
+      "SHA256": "5024C5A3F0F868B15B78996DB4FF0D8D1C0F9305A7D1669C67CF90DB5FD00103"
+    },
+    {
+      "RelativePath": "Mods/BackgroundMute.dll",
+      "SHA256": "A3367B90C5B45DC52649DC4DD40F02F9BB3AEFC4C15940DD295059F625A34343"
+    }
+  ]
+}
