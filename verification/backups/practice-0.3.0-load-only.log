@@ -1,0 +1,106 @@
+[18:42:51.261] [MelonLoader.Bootstrap] Using HostFXR Path: F:\SteamLibrary\steamapps\common\Muse Dash\MelonLoader\Dependencies\dotnet\host\fxr\6.0.36\hostfxr.dll
+[18:42:51.264] [MelonLoader.Bootstrap] Using .NET runtime: 'F:\SteamLibrary\steamapps\common\Muse Dash\MelonLoader\Dependencies\dotnet'
+
+[18:42:51.525] ------------------------------
+[18:42:51.526] MelonLoader v0.7.3 Open-Beta
+[18:42:51.527] OS: Windows 10
+[18:42:51.527] Hash Code: BDD43DC0F3893C208C95389B863AB61C967AE14204DA0DD8051647E754C8709B
+[18:42:51.527] ------------------------------
+[18:42:51.527] Game Type: Il2cpp
+[18:42:51.527] Game Arch: x64
+[18:42:51.527] ------------------------------
+[18:42:51.527] Command-Line: 
+[18:42:51.528] ------------------------------
+[18:42:51.528] Core::BasePath = F:\SteamLibrary\steamapps\common\Muse Dash
+[18:42:51.528] Game::BasePath = F:\SteamLibrary\steamapps\common\Muse Dash
+[18:42:51.528] Game::DataPath = F:\SteamLibrary\steamapps\common\Muse Dash\musedash_Data
+[18:42:51.529] Game::ApplicationPath = F:\SteamLibrary\steamapps\common\Muse Dash\musedash.exe
+[18:42:51.529] Runtime Type: net6
+[18:42:51.596] ------------------------------
+[18:42:51.596] Game Name: MuseDash
+[18:42:51.596] Game Developer: PeroPeroGames
+[18:42:51.598] Unity Version: 2019.4.41f1
+[18:42:51.598] Game Version: 6.8.0
+[18:42:51.598] ------------------------------
+
+[18:42:52.100] Preferences Loaded!
+
+[18:42:52.111] Loading UserLibs...
+[18:42:52.113] 0 UserLibs loaded.
+
+[18:42:52.113] Loading Plugins...
+[18:42:52.118] 0 Plugins loaded.
+
+[18:42:52.536] Loading Il2CppAssemblyGenerator...
+[18:42:52.572] [Il2CppAssemblyGenerator] Contacting RemoteAPI...
+[18:42:52.958] [Il2CppAssemblyGenerator] RemoteAPI.DumperVersion = null
+[18:42:52.958] [Il2CppAssemblyGenerator] RemoteAPI.ObfuscationRegex = null
+[18:42:52.959] [Il2CppAssemblyGenerator] RemoteAPI.MappingURL = null
+[18:42:52.959] [Il2CppAssemblyGenerator] RemoteAPI.MappingFileSHA512 = null
+[18:42:52.962] [Il2CppAssemblyGenerator] Using Cpp2IL Version: 2022.1.0-pre-release.21
+[18:42:52.962] [Il2CppAssemblyGenerator] Using Il2CppInterop Version = 1.5.1-ci.845+f03c8f4ae507d47ea814f3d11d1ec6b0391c1576
+[18:42:52.963] [Il2CppAssemblyGenerator] Using Unity Dependencies Version = 2019.4.41
+[18:42:52.963] [Il2CppAssemblyGenerator] Using Deobfuscation Regex = null
+[18:42:52.963] [Il2CppAssemblyGenerator] Cpp2IL is up to date.
+[18:42:52.963] [Il2CppAssemblyGenerator] Cpp2IL.Plugin.StrippedCodeRegSupport is up to date.
+[18:42:52.964] [Il2CppAssemblyGenerator] UnityDependencies is up to date.
+[18:42:52.964] [Il2CppAssemblyGenerator] Checking GameAssembly...
+[18:42:53.253] [Il2CppAssemblyGenerator] Assembly is up to date. No Generation Needed.
+
+[18:42:53.254] Loading Mods...
+[18:42:53.279] ------------------------------
+[18:42:53.289] Melon Assembly loaded: '.\Mods\BetterSort.dll'
+[18:42:53.289] SHA256 Hash: '84F18C1CC43032ED7683C520BCA07730189CC0B1064C0A081CD3AD5B381E36A3'
+[18:42:53.291] Melon Assembly loaded: '.\Mods\MuseDashMirror.dll'
+[18:42:53.291] SHA256 Hash: 'DC0DE658BB36855805D676E2989815D82797A98EBA973745A158D040D54BEBFD'
+[18:42:53.292] Melon Assembly loaded: '.\Mods\RuntimeCheck.dll'
+[18:42:53.292] SHA256 Hash: 'E6B63387551A63EBEE53F8E24FF4B066B026030B3736F8070AF674D0D7545979'
+[18:42:53.294] Melon Assembly loaded: '.\Mods\SegmentPractice.dll'
+[18:42:53.294] SHA256 Hash: '6358413BFF699B499533AA580F0170B68FC45D80D3A8C98133582F0CA309E7B1'
+[18:42:53.303] [WARNING] ==Normal users can ignore this warning==
+Melon 'BetterSort' by 'Thedeergod & BetterSort Contributors' has version '0.6.36.2' which does not use the Semantic Versioning format. Versions using formats other than the Semantic Versioning format will not be supported in the future versions of MelonLoader.
+For more details, see: https://semver.org
+
+[18:42:53.672] ------------------------------
+[18:42:53.672] MuseDashMirror v3.4.2
+[18:42:53.673] by lxy
+[18:42:53.673] Assembly: MuseDashMirror.dll
+[18:42:53.673] ------------------------------
+[18:42:53.676] ------------------------------
+[18:42:53.676] BetterSort v0.6.36.2
+[18:42:53.677] by Thedeergod & BetterSort Contributors
+[18:42:53.677] Assembly: BetterSort.dll
+[18:42:53.677] ------------------------------
+[18:42:53.679] ------------------------------
+[18:42:53.680] SegmentPractice v0.3.0
+[18:42:53.680] by reed
+[18:42:53.680] Assembly: SegmentPractice.dll
+[18:42:53.680] ------------------------------
+[18:42:53.683] ------------------------------
+[18:42:53.683] PracticeRuntimeCheck v1.0.0
+[18:42:53.683] by local verification
+[18:42:53.683] Assembly: RuntimeCheck.dll
+[18:42:53.683] ------------------------------
+[18:42:53.684] ------------------------------
+[18:42:53.684] 4 Mods loaded.
+
+[18:42:54.766] [Il2CppInterop] Registered mono type MelonLoader.Support.MonoEnumeratorWrapper in il2cpp domain
+[18:42:54.833] Support Module Loaded: F:\SteamLibrary\steamapps\common\Muse Dash\MelonLoader\Dependencies\SupportModules\Il2Cpp.dll
+[18:42:56.369] [BetterSort] MelonPreferences Loaded from F:\SteamLibrary\steamapps\common\Muse Dash\UserData\BetterSort.cfg
+[18:42:56.395] [BetterSort] [BetterSort] 物量缓存:50 条
+[18:42:56.575] [BetterSort] [BetterSort] 日志扫描完成:8 个文件,18 条最佳成绩
+[18:42:56.592] [BetterSort] 数据层初始化完成
+[18:42:56.605] [BetterSort] [BetterSort] moe 排名:账号 ID 未知,跳过(下次日志刷新后自动重试)
+[18:42:56.605] [BetterSort] v0.6.36.2 已初始化。排序模式:Achievement
+[18:42:56.606] [BetterSort] 循环=F8 窗口=F9 切档=R。等待场景就绪后建 UI...
+[18:42:56.660] SegmentPractice 0.3.0 已加载：关卡内跳转，无需重载开场。F10 面板 / F4 跳转 / F6 起点 / F7 终点 / F8 循环 / F5 重练 / F11 暂停
+[18:42:57.402] [Il2CppInterop] Registered mono type MelonLoader.Support.SM_Component in il2cpp domain
+[18:42:57.409] [BetterSort] OnSceneWasLoaded: scene='Driver' buildIndex=0
+[18:42:57.410] verification scene Driver
+[18:42:57.866] [WARNING] [BetterSort] [BetterSort] 在线曲包名拉取失败(用静态表):Response status code does not indicate success: 502 (Bad Gateway).
+[18:42:57.868] [WARNING] [BetterSort] [BetterSort] moe 定数拉取失败:Response status code does not indicate success: 502 (Bad Gateway).
+[18:42:57.868] [BetterSort] 定数缓存刷新完成:md=0 moe=0
+[18:42:57.928] [BetterSort] OnSceneWasLoaded: scene='Welcome' buildIndex=-1
+[18:42:57.932] verification scene Welcome
+[18:43:43.883] [BetterSort] 已卸载。
+[18:43:43.992] Preferences Saved!
