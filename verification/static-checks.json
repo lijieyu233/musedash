@@ -1,0 +1,34 @@
+{
+  "Date": "2026-11-04",
+  "Packages": [
+    {
+      "Package": "MelonLoader-0.7.3-x64.zip",
+      "CheckedFiles": 164,
+      "Result": "PASS"
+    },
+    {
+      "Package": "BetterSort-v0.6.36.zip",
+      "CheckedFiles": 2,
+      "Result": "PASS"
+    },
+    {
+      "Package": "dotnet-runtime-6.0.36-win-x64.zip",
+      "CheckedFiles": 228,
+      "Result": "PASS"
+    },
+    {
+      "Package": "windowsdesktop-runtime-6.0.36-win-x64.zip",
+      "CheckedFiles": 282,
+      "Result": "PASS"
+    },
+    {
+      "Package": "Local mod builds",
+      "CheckedFiles": 3,
+      "Result": "PASS"
+    }
+  ],
+  "OriginalFilesChecked": 5366,
+  "OriginalFileSizeAndTime": "PASS",
+  "SortConfig": "Achievement / ascending=true",
+  "RuntimeVerification": "See runtime-checks.json and practice-status.json; loading alone does not verify practice looping"
+}
